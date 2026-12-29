@@ -1,0 +1,7 @@
+{
+  "name":"Блин’С · Первый дом", "short_name":"Блин’С",
+  "lang":"ru", "start_url":"./", "scope":"./", "id":"./",
+  "display":"standalone", "orientation":"landscape",
+  "theme_color":"#153d3d", "background_color":"#153d3d",
+  "icons":[{"src":"icon.png","sizes":"512x512","type":"image/png"},{"src":"icon.svg","sizes":"any","type":"image/svg+xml"}]
+}
